@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+primer/
+data/*
+!data/1UBQ_protein.pdb
+!data/1UBQ.mtz
+*.log
+*.aux
+*.out
