@@ -6,8 +6,8 @@
 \newcommand{\head}[1]{\par\smallskip\textbf{\large #1}\par}
 \begin{document}
 \begin{center}
-{\Large\textbf{Can X-ray amplitudes find a hidden protein conformation?}}\\[3pt]
-Prithwish Ghosh \quad SFCalculator take-home for Seonghui Min
+{\Large\textbf{Finding hidden conformations in cyclophilin A using SFCalculator}}\\[3pt]
+Prithwish Ghosh \quad Take-home for Seonghui Min
 \end{center}
 
 \textbf{Summary.} I took a room temperature structure of cyclophilin A, deleted all of its alternate conformations, and used SFCalculator to check if the measured amplitudes could find them again. They can, but only partly. Residues with a hidden state usually score higher than controls (AUC 0.80, 95\% CI 0.65 to 0.93), but only 3 of 14 score higher than every control. Gradient descent from the known state found the right orientation for 1 of 14 residues, and starting from several rotamers found 7. My first version got a perfect 14 of 14, which turned out to be a mistake in my setup.

@@ -1,4 +1,4 @@
-# Finding hidden protein conformations from X-ray amplitudes
+# Finding hidden conformations in cyclophilin A using SFCalculator
 
 I deleted the alternate conformations of cyclophilin A (PDB 3K0N) and used SFCalculator to test whether the diffraction data can find them again. The full write-up is in `writeup/writeup.pdf`.
 
